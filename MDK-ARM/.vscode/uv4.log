@@ -1,0 +1,25 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'E:\keiil5\ARM\ARMCC\Bin'
+Build target '13Province'
+compiling main.c...
+../Core/Src/main.c(98): warning:  #167-D: argument of type "u8 *" is incompatible with parameter of type "char *restrict"
+      sprintf(lcd_buf,"       PSD    ");
+../Core/Src/main.c(101): warning:  #167-D: argument of type "u8 *" is incompatible with parameter of type "char *restrict"
+      sprintf(lcd_buf,"   B1:%c      ",psd_disp[0]);
+../Core/Src/main.c(103): warning:  #167-D: argument of type "u8 *" is incompatible with parameter of type "char *restrict"
+      sprintf(lcd_buf,"   B2:%c      ",psd_disp[1]);
+../Core/Src/main.c(105): warning:  #167-D: argument of type "u8 *" is incompatible with parameter of type "char *restrict"
+      sprintf(lcd_buf,"   B3:%c      ",psd_disp[2]); 
+../Core/Src/main.c(114): warning:  #167-D: argument of type "u8 *" is incompatible with parameter of type "char *restrict"
+  	    sprintf(lcd_buf,"       STA    ");
+../Core/Src/main.c(117): warning:  #167-D: argument of type "u8 *" is incompatible with parameter of type "char *restrict"
+       sprintf(lcd_buf,"    F:%dHz   ",Fre_PA1);
+../Core/Src/main.c(119): warning:  #167-D: argument of type "u8 *" is incompatible with parameter of type "char *restrict"
+      sprintf(lcd_buf,"    D:%d%%   ",duty);
+../Core/Src/main.c(146): warning:  #550-D: variable "key_up"  was set but never used
+    u8 key_val,key_down,key_up = 0;
+../Core/Src/main.c: 8 warnings, 0 errors
+linking...
+Program Size: Code=17278 RO-data=5402 RW-data=72 ZI-data=2112  
+FromELF: creating hex file...
+"13Province\13Province.axf" - 0 Error(s), 8 Warning(s).
+Build Time Elapsed:  00:00:03
